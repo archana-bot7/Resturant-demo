@@ -1,0 +1,416 @@
+export const BRAND_CONFIG = {
+  name: 'KRUNCHY',
+  tagline: 'Finger Lickin’ Crispy',
+  currency: '₹',
+  locations: [
+    'Krunchy Gorakhpur City Mall',
+    'Krunchy Central Plaza, MG Road',
+    'Krunchy Tech Park Express',
+    'Krunchy Riverside Food Court',
+  ],
+  timeSlots: [
+    'ASAP (25 - 30 mins)',
+    '11:15 AM - 11:30 AM',
+    '12:00 PM - 12:15 PM',
+    '01:30 PM - 01:45 PM',
+    '07:30 PM - 07:45 PM',
+  ],
+};
+
+export const CATEGORIES = [
+  'Signature Specials',
+  'Dunked Korean Range',
+  'Double Chicken Dynamite',
+  'Epic Meal of the Day',
+  'Burgers',
+  'Box Meals',
+  'Variety Buckets',
+  'Chicken Buckets',
+  'Snacks',
+  'Rice Bowlz',
+  'Veg',
+  'Beverages and Desserts',
+];
+
+export const MENU_ITEMS = [
+  {
+    id: 'sig-tomahawk-steak',
+    name: 'CHARGRILLED TOMAHAWK STEAK',
+    category: 'Signature Specials',
+    price: 899,
+    image: '/images/tomahawk-steak.jpg',
+    description:
+      'Herb-basted bone-in ribeye steak seared to perfection with roasted baby potatoes, charred broccoli & peppers. (Serve: 1-2 | 720 kcal)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-grilled-octopus',
+    name: 'FLAME-CHARRED OCTOPUS',
+    category: 'Signature Specials',
+    price: 649,
+    image: '/images/grilled-octopus.jpg',
+    description:
+      'Smoky grilled octopus tentacles glazed with chili-garlic butter, fresh lime & spicy dipping sauce. (Serve: 1-2 | 410 kcal)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-masala-crab',
+    name: 'SPICY MASALA CRAB ROAST',
+    category: 'Signature Specials',
+    price: 699,
+    image: '/images/masala-crab.jpg',
+    description:
+      'Whole crab simmered in rich coastal roasted spice masala with caramelized onions & fresh coriander. (Serve: 1-2 | 520 kcal)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-handi-chicken',
+    name: 'COPPER HANDI CHICKEN CURRY',
+    category: 'Signature Specials',
+    price: 399,
+    image: '/images/handi-chicken.jpg',
+    description:
+      'Slow-cooked bone-in chicken in a rich tomato-cashew gravy served steaming hot in a traditional copper handi. (Serve: 2 | 580 kcal)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'sig-royal-curry-feast',
+    name: 'ROYAL CURRY & NAAN FEAST',
+    category: 'Signature Specials',
+    price: 549,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      'Assorted signature curries, dal makhani, fragrant basmati rice & tandoori butter naan platter. (Serve: 2 | 940 kcal)',
+    isVeg: true,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-chicken-biryani',
+    name: 'ROYAL DUM CHICKEN BIRYANI',
+    category: 'Signature Specials',
+    price: 349,
+    image: '/images/chicken-biryani.jpg',
+    description:
+      'Saffron-infused long-grain basmati rice layered with spiced chicken, crispy fried onions & fresh herbs. (Serve: 1-2 | 640 kcal)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-mutton-nihari',
+    name: 'SLOW-COOKED MUTTON NIHARI',
+    category: 'Signature Specials',
+    price: 599,
+    image: '/images/mutton-nihari.jpg',
+    description:
+      'Tender lamb shank braised overnight in aromatic whole spices, served with rich bone-marrow jus. (Serve: 1-2 | 690 kcal)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'sig-paneer-handi-combo',
+    name: 'PANEER MAKHANI & RICE BOWL',
+    category: 'Signature Specials',
+    price: 329,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      'Creamy cottage cheese curry paired with jeera basmati rice and warm tandoori flatbread. (Serve: 1 | 590 kcal)',
+    isVeg: true,
+    isBestseller: false,
+  },
+  {
+    id: 'kd-wings-2pc',
+    name: 'KOREAN DUNKED 2PC HOT WINGS',
+    category: 'Dunked Korean Range',
+    price: 89,
+    image: '/images/grilled-octopus.jpg',
+    description:
+      '2 crispy Hot Wings dunked in Korean sauce for a flavourful kick. (Serve: 1 | Avg Wt: 80g | 238 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'kd-hc-1pc',
+    name: '1 PC KOREAN DUNKED HC',
+    category: 'Dunked Korean Range',
+    price: 149,
+    image: '/images/mutton-nihari.jpg',
+    description:
+      '1 pc Crispy Korean-style Hot & Crispy chicken. (Serve: 1 | Avg Wt: 90g | 248 kcal | Contains: Wheat, Soya, Milk)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'kd-strips-4pc',
+    name: 'KOREAN DUNKED 4PC STRIPS',
+    category: 'Dunked Korean Range',
+    price: 199,
+    image: '/images/tomahawk-steak.jpg',
+    description:
+      '4 tender boneless chicken strips glazed in sweet-spicy Korean sauce. (Serve: 1-2 | 340 kcal | Contains: Wheat, Soya)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'kd-zinger-burger',
+    name: 'KOREAN DUNKED ZINGER BURGER',
+    category: 'Dunked Korean Range',
+    price: 229,
+    image: '/images/masala-crab.jpg',
+    description:
+      'Crispy fillet dunked in fiery Korean glaze with sesame slaw in a toasted bun. (Serve: 1 | 490 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'kd-popcorn-bowl',
+    name: 'KOREAN DUNKED POPCORN BOWL',
+    category: 'Dunked Korean Range',
+    price: 179,
+    image: '/images/chicken-biryani.jpg',
+    description:
+      'Crunchy chicken popcorn tossed in sticky Korean gochujang glaze. (Serve: 1 | 380 kcal | Contains: Wheat, Soya)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'dynamite-double-zinger',
+    name: 'DOUBLE CHICKEN DYNAMITE BURGER',
+    category: 'Double Chicken Dynamite',
+    price: 259,
+    image: '/images/tomahawk-steak.jpg',
+    description:
+      'Double crispy chicken fillets layered with fiery dynamite mayo & cheddar. (Serve: 1 | 540 kcal | Contains: Wheat, Egg, Milk)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'dynamite-loaded-fries',
+    name: 'DYNAMITE CHICKEN LOADED FRIES',
+    category: 'Double Chicken Dynamite',
+    price: 189,
+    image: '/images/handi-chicken.jpg',
+    description:
+      'Golden fries topped with crispy chicken bites, cheese sauce & dynamite drizzle. (Serve: 1-2 | 460 kcal | Contains: Milk)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'dynamite-wrap',
+    name: 'DOUBLE CHICKEN DYNAMITE WRAP',
+    category: 'Double Chicken Dynamite',
+    price: 219,
+    image: '/images/grilled-octopus.jpg',
+    description:
+      'Two crispy chicken strips rolled in a warm tortilla with spicy dynamite mayo. (Serve: 1 | 430 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'dynamite-bucket-6pc',
+    name: 'DYNAMITE 6PC WINGS COMBO',
+    category: 'Double Chicken Dynamite',
+    price: 289,
+    image: '/images/masala-crab.jpg',
+    description:
+      '6 spicy wings served with dynamite dip & chilled cola. (Serve: 2 | 610 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'epic-meal-saver',
+    name: 'EPIC SAVER COMBO MEAL',
+    category: 'Epic Meal of the Day',
+    price: 299,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      'Classic Zinger Burger, medium crispy fries, 2pc hot wings & chilled cola. (Serve: 1 | 780 kcal | Contains: Wheat, Milk)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'classic-zinger',
+    name: 'CLASSIC ZINGER BURGER',
+    category: 'Burgers',
+    price: 199,
+    image: '/images/tomahawk-steak.jpg',
+    description:
+      'Signature crunchy chicken fillet with fresh lettuce and creamy mayo in a sesame bun. (Serve: 1 | 440 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'tandoori-zinger',
+    name: 'TANDOORI ZINGER BURGER',
+    category: 'Burgers',
+    price: 209,
+    image: '/images/handi-chicken.jpg',
+    description:
+      'Spicy tandoori-marinated crispy chicken fillet topped with smoky herb sauce. (Serve: 1 | 465 kcal | Contains: Wheat, Milk)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'all-in-one-box',
+    name: 'ALL IN ONE CHICKEN BOX MEAL',
+    category: 'Box Meals',
+    price: 349,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      '1 Zinger Burger, 1 Pc Hot & Crispy, 2 Hot Wings, Regular Fries & Pepsi. (Serve: 1 | 890 kcal | Contains: Wheat, Soya)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'mingles-variety-bucket',
+    name: 'MINGLES VARIETY BUCKET',
+    category: 'Variety Buckets',
+    price: 499,
+    image: '/images/mutton-nihari.jpg',
+    description:
+      '4 Hot Wings, 2 Chicken Strips, Regular Popcorn & Medium Fries with 2 dips. (Serve: 2-3 | 1120 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'hot-crispy-8pc-bucket',
+    name: '8 PC HOT & CRISPY BUCKET',
+    category: 'Chicken Buckets',
+    price: 749,
+    image: '/images/handi-chicken.jpg',
+    description:
+      'Save 25% on 8 pcs of our signature crunchy Hot & Crispy fried chicken. (Serve: 4 | 1840 kcal | Contains: Wheat, Soya)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'peri-peri-strips-5pc',
+    name: '5 PC PERI PERI BONELESS STRIPS',
+    category: 'Chicken Buckets',
+    price: 279,
+    image: '/images/grilled-octopus.jpg',
+    description:
+      'Tender boneless chicken strips dusted with tangy peri-peri spice. (Serve: 1-2 | 410 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'large-popcorn',
+    name: 'LARGE CRISPY POPCORN CHICKEN',
+    category: 'Snacks',
+    price: 229,
+    image: '/images/masala-crab.jpg',
+    description:
+      'Bite-sized golden crispy chicken popcorn seasoned with signature herbs. (Serve: 2 | 490 kcal | Contains: Wheat)',
+    isVeg: false,
+    isBestseller: false,
+  },
+  {
+    id: 'golden-fries-med',
+    name: 'MEDIUM GOLDEN FRENCH FRIES',
+    category: 'Snacks',
+    price: 119,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      'Crispy golden potato fries lightly salted to perfection. (Serve: 1 | 310 kcal | Vegan Friendly)',
+    isVeg: true,
+    isBestseller: false,
+  },
+  {
+    id: 'smoky-rice-bowl',
+    name: 'SMOKY GRILLED RICE BOWL',
+    category: 'Rice Bowlz',
+    price: 219,
+    image: '/images/chicken-biryani.jpg',
+    description:
+      'Aromatic spiced rice topped with crispy chicken popcorn & rich gravy. (Serve: 1 | 520 kcal | Contains: Soya, Wheat)',
+    isVeg: false,
+    isBestseller: true,
+  },
+  {
+    id: 'veg-zinger-burger',
+    name: 'CRISPY VEG ZINGER BURGER',
+    category: 'Veg',
+    price: 179,
+    image: '/images/royal-curry-feast.jpg',
+    description:
+      'Crunchy vegetable & herb patty with shredded lettuce and tangy mayo. (Serve: 1 | 390 kcal | Contains: Wheat, Milk)',
+    isVeg: true,
+    isBestseller: false,
+  },
+  {
+    id: 'veg-paneer-wrap',
+    name: 'SPICY PANEER CRISPY WRAP',
+    category: 'Veg',
+    price: 169,
+    image: '/images/handi-chicken.jpg',
+    description:
+      'Toasted tortilla wrap stuffed with crispy paneer, salsa & cheese sauce. (Serve: 1 | 360 kcal | Contains: Wheat, Milk)',
+    isVeg: true,
+    isBestseller: false,
+  },
+  {
+    id: 'chilled-pepsi-500',
+    name: 'CHILLED COLA (500 ML)',
+    category: 'Beverages and Desserts',
+    price: 69,
+    image: '/images/mutton-nihari.jpg',
+    description:
+      'Ice-cold refreshing cola beverage served with lemon zest. (Serve: 1 | 190 kcal)',
+    isVeg: true,
+    isBestseller: false,
+  },
+  {
+    id: 'choco-lava-brownie',
+    name: 'WARM FUDGE CHOCOLATE BROWNIE',
+    category: 'Beverages and Desserts',
+    price: 109,
+    image: '/images/chicken-biryani.jpg',
+    description:
+      'Rich, gooey dark chocolate brownie baked fresh for dessert lovers. (Serve: 1 | 340 kcal | Contains: Wheat, Milk)',
+    isVeg: true,
+    isBestseller: true,
+  },
+];
+
+export const ADDON_OPTIONS = [
+  { id: 'extra-cheese', name: 'Extra Cheddar Cheese Slice', price: 35 },
+  { id: 'spicy-mayo', name: 'Dynamite Spicy Mayo Dip', price: 25 },
+  { id: 'fries-upgrade', name: 'Add Regular Crispy Fries', price: 89 },
+  { id: 'cola-combo', name: 'Add Chilled Cola (330ml)', price: 55 },
+];
+
+export const DEALS = [
+  {
+    code: 'KRUNCH50',
+    title: 'FLAT ₹50 OFF',
+    subtitle: 'On all orders above ₹399',
+    minOrder: 399,
+    discountType: 'flat',
+    discountValue: 50,
+    badge: 'POPULAR',
+  },
+  {
+    code: 'BUCKET20',
+    title: '20% OFF UP TO ₹150',
+    subtitle: 'Valid on Buckets & Box Meals above ₹499',
+    minOrder: 499,
+    discountType: 'percent',
+    discountValue: 20,
+    maxDiscount: 150,
+    badge: 'BEST VALUE',
+  },
+  {
+    code: 'WELCOME100',
+    title: 'FLAT ₹100 OFF',
+    subtitle: 'First demo order special on ₹599+',
+    minOrder: 599,
+    discountType: 'flat',
+    discountValue: 100,
+    badge: 'NEW USER',
+  },
+];
+
